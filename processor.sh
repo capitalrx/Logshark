@@ -16,7 +16,7 @@ if [[ ! -d "./Output" ]]; then
 fi
 
 echo "Uploading results to ${S3_OUTPUT_URI}..."
-aws s3 cp ./Output/ "${S3_OUTPUT_URI}${NOW}/" \
+aws s3 cp ./Output "${S3_OUTPUT_URI}${NOW}/" \
     --recursive
 
 echo "Done."
